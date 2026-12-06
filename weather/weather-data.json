@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-06T10:58:07.184Z",
+  "updatedAt": "2026-12-06T19:13:11.464Z",
   "failedStations": [],
   "observations": {
     "KFLOVIED224": {
       "stationID": "KFLOVIED224",
-      "obsTimeUtc": "2026-12-06T10:57:36Z",
-      "epoch": 1796554656,
-      "humidity": 98,
-      "winddir": 293,
-      "solarRadiation": 0,
-      "uv": 0,
+      "obsTimeUtc": "2026-12-06T19:12:36Z",
+      "epoch": 1796584356,
+      "humidity": 69,
+      "winddir": 0,
+      "solarRadiation": 109.2,
+      "uv": 1,
       "qcStatus": 1,
       "imperial": {
-        "temp": 70,
-        "heatIndex": 70,
-        "windChill": 70,
-        "dewpt": 69,
-        "windSpeed": 0,
-        "windGust": 0,
-        "pressure": 30.11,
+        "temp": 84,
+        "heatIndex": 91,
+        "windChill": 84,
+        "dewpt": 73,
+        "windSpeed": 1,
+        "windGust": 2,
+        "pressure": 30.03,
         "precipRate": 0,
         "precipTotal": 0.02
       }
     },
     "KMIMOUNT110": {
       "stationID": "KMIMOUNT110",
-      "obsTimeUtc": "2026-12-06T10:57:14Z",
-      "epoch": 1796554634,
+      "obsTimeUtc": "2026-12-06T19:12:14Z",
+      "epoch": 1796584334,
       "humidity": 99,
-      "winddir": 248,
-      "solarRadiation": 0,
-      "uv": 0,
+      "winddir": 180,
+      "solarRadiation": 22.9,
+      "uv": 1,
       "qcStatus": -1,
       "imperial": {
-        "temp": 42,
-        "heatIndex": 42,
-        "windChill": 42,
-        "dewpt": 42,
+        "temp": 48,
+        "heatIndex": 48,
+        "windChill": 48,
+        "dewpt": 48,
         "windSpeed": 2,
         "windGust": 2,
-        "pressure": 29.68,
+        "pressure": 29.18,
         "precipRate": 0,
-        "precipTotal": 0.01
+        "precipTotal": 0.27
       }
     }
   }
