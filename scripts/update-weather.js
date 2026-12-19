@@ -8,7 +8,7 @@ const MAX_ATTEMPTS = 3;
 const REQUEST_TIMEOUT_MS = 15000;
 
 if (!API_KEY) {
-  console.error('ERROR: WU_API_KEY is not set.');
+  console.error('::error::WU_API_KEY is not set.');
   process.exit(1);
 }
 
@@ -75,10 +75,11 @@ async function fetchStation(stationId) {
       console.log('Success:', stationId);
       return publicObservation(observation);
     } catch (error) {
+      const reason = error.name === 'TimeoutError' ? 'timeout' : error.message;
       if (attempt === MAX_ATTEMPTS) {
-        throw new Error(stationId + ': ' + error.message);
+        throw new Error(stationId + ': ' + reason);
       }
-      console.warn(stationId + ': attempt ' + attempt + ' failed; retrying');
+      console.warn(stationId + ': attempt ' + attempt + ' failed (' + reason + '); retrying');
       await new Promise((resolve) => setTimeout(resolve, attempt * 1000));
     }
   }
@@ -98,7 +99,7 @@ async function main() {
       output.observations[stationId] = await fetchStation(stationId);
       successCount++;
     } catch (error) {
-      console.error('ERROR:', error.message);
+      console.warn('::warning::' + error.message);
       output.failedStations.push(stationId);
       output.observations[stationId] =
         previous.observations?.[stationId] || null;
@@ -106,10 +107,9 @@ async function main() {
   }
 
   if (successCount === 0) {
-    // Do not overwrite useful observations (or change their timestamp)
-    // when both API requests failed.
-    console.error('ERROR: No stations updated; preserving previous JSON.');
-    process.exitCode = 1;
+    // Transient API outage: keep previous JSON and exit cleanly so the
+    // scheduled run does not show as failed.
+    console.warn('::warning::No stations updated; preserving previous JSON.');
     return;
   }
 
@@ -121,6 +121,6 @@ async function main() {
 }
 
 main().catch((error) => {
-  console.error('Fatal error:', error.message);
+  console.error('::error::Fatal error: ' + error.message);
   process.exitCode = 1;
 });
