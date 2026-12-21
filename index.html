@@ -1,149 +1,253 @@
-<!DOCTYPE html><html lang="en"><head> <meta charset="UTF-8"> <title>Patric R. Spence</title> <link rel="icon" type="image/png" href="./favicon.png" /> <link rel="apple-touch-icon" href="./favicon.png" /> <meta name="viewport" content="width=device-width, initial-scale=1"> <meta name="description" content="Public academic profiles, publications, and related projects for Patric R. Spence, Professor of Communication."> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400&display=swap" rel="stylesheet"> <style> * { box-sizing: border-box; } body { margin: 0; font-family: "Roboto", system-ui, -apple-system, sans-serif; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #181818; color: #f5f5f5; } .page { padding: 36px 24px; width: 100%; max-width: 620px; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Public academic profiles, publications, and related projects for Patric R. Spence, Professor of Communication.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Patric R. Spence</title>
 
+  <link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
 
-  
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Patric R. Spence",
+        "jobTitle": "Professor of Communication",
+        "description": "Professor of Communication whose research focuses on human–machine communication and crisis and risk communication.",
+        "knowsAbout": [
+          "Human–Machine Communication",
+          "Crisis and Risk Communication"
+        ],
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "ORCID",
+          "value": "0000-0002-1793-6871"
+        },
+        "sameAs": [
+          "https://scholar.google.com/citations?user=75AWeKoAAAAJ&hl=en",
+          "https://orcid.org/0000-0002-1793-6871",
+          "https://www.webofscience.com/wos/author/record/LEM-0744-2024",
+          "https://www.sciencedirect.com/author/15847046400/patric-r-spence",
+          "https://topscinet.com/scientist_profile/Spence,%20Patric%20R./2004/?stype=single_year",
+          "https://research.com/u/patric-r-spence"
+        ]
+      }
+    }
+  </script>
 
-    header {
-      text-align: center;
-      margin-bottom: 36px;
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #16233b;
+      --muted: #4c5a73;
+      --blue: #2a64c4;
+      --blue-dark: #20519f;
+      --pale-blue: #eef3fb;
+      --line: #d6dfee;
+      --white: #ffffff;
+      --sans: "IBM Plex Sans", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --serif: "Spectral", Georgia, "Times New Roman", serif;
     }
 
-    header h1 {
-      margin: 0 0 10px 0;
-      font-size: 2.2rem;
-      font-weight: 300;
-      letter-spacing: 0.04em;
-      color: #f5f5f5;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
 
-    .subtitle {
-      margin: 0 0 10px 0;
-      font-size: 0.85rem;
-      font-weight: 400;
-      color: #bdbdbd;
-      letter-spacing: 0.02em;
-      white-space: nowrap;
-    }
-
-    .note {
-      margin: 0 0 20px 0;
-      font-size: 0.8rem;
-      font-weight: 400;
-      color: #8f8f8f;
-      letter-spacing: 0.01em;
-    }
-
-    .divider {
-      border: none;
-      border-top: 1px solid #3d3d3d;
-      margin: 0 auto;
-      width: 80%;
-    }
-
-    .button-list {
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
       display: flex;
       flex-direction: column;
-      gap: 12px;
-      margin-top: 32px;
+      font-family: var(--sans);
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--white);
     }
+
+    .container {
+      width: min(100% - 3rem, 760px);
+      margin-inline: auto;
+    }
+
+    header {
+      padding: clamp(3.25rem, 8vw, 6rem) 0 2.75rem;
+      text-align: center;
+    }
+
+    h1, h2 {
+      font-family: var(--serif);
+      line-height: 1.15;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 6vw, 3.75rem);
+      letter-spacing: -0.035em;
+      margin: 0 0 .55rem;
+    }
+
+    .accent-rule {
+      width: 48px;
+      height: 3px;
+      margin: 0 auto 1.15rem;
+      border: 0;
+      background: var(--blue);
+    }
+
+    .role {
+      margin: 0;
+      font-size: 1.125rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .research-areas {
+      margin: .3rem 0 0;
+      color: var(--blue-dark);
+      font-size: 1rem;
+    }
+
+    main {
+      background: var(--pale-blue);
+      border-block: 1px solid var(--line);
+      padding: 2rem 0 2.5rem;
+    }
+
+    h2 {
+      text-align: center;
+      margin: 0 0 .85rem;
+      font-size: 1.55rem;
+      letter-spacing: -.015em;
+    }
+
+    .link-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: .7rem;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .link-list li { display: flex; min-width: 0; }
 
     .btn-link {
-      display: inline-flex;
+      display: flex;
       align-items: center;
-      justify-content: center;
+      justify-content: space-between;
+      gap: .85rem;
       width: 100%;
-      padding: 13px 20px;
-      border-radius: 6px;
-      border: 1px solid #565656;
-      background-color: transparent;
-      color: #eeeeee;
-      font-family: "Roboto", sans-serif;
-      font-size: 0.96rem;
-      font-weight: 400;
+      min-height: 56px;
+      padding: .8rem 1rem;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--white);
+      color: var(--blue-dark);
       text-decoration: none;
-      cursor: pointer;
-      letter-spacing: 0.03em;
-      transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
-      text-align: center;
-      white-space: normal;
+      font-size: .97rem;
+      line-height: 1.4;
+      font-weight: 500;
+      transition: background-color .15s ease, border-color .15s ease, color .15s ease;
     }
 
-    .btn-link:hover,
+    .btn-link .label { min-width: 0; overflow-wrap: anywhere; }
+
+    .btn-link .arrow {
+      flex: none;
+      font-size: 1.1rem;
+      line-height: 1;
+      color: var(--blue);
+    }
+
+    .btn-link:hover {
+      border-color: var(--blue);
+      color: var(--blue-dark);
+      background: #f8faff;
+    }
+
     .btn-link:focus-visible {
-      border-color: #9a9a9a;
-      background-color: #222222;
-      outline: none;
+      outline: 3px solid var(--blue-dark);
+      outline-offset: 3px;
     }
 
-    .btn-link:active {
-      background-color: #282828;
+    .btn-link.primary {
+      color: var(--white);
+      background: var(--blue);
+      border-color: var(--blue);
+      font-weight: 600;
     }
+
+    .btn-link.primary .arrow { color: var(--white); }
+    .btn-link.primary:hover { background: var(--blue-dark); border-color: var(--blue-dark); }
 
     footer {
-      margin-top: 32px;
+      margin-top: auto;
+      color: var(--muted);
+      padding: 1.8rem 0;
       text-align: center;
-      font-size: 0.78rem;
-      color: #6f6f6f;
+      font-size: .875rem;
     }
 
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 1.75rem;
-      }
+    @media (max-width: 620px) {
+      .container { width: min(100% - 2rem, 760px); }
+      header { padding: 2.8rem 0 2rem; }
+      .role { font-size: 1.04rem; }
+      .research-areas { font-size: .95rem; }
+      .research-areas span { display: block; }
+      .research-areas .separator { display: none; }
+      main { padding: 1.65rem 0 2rem; }
+      .link-list { grid-template-columns: 1fr; gap: .6rem; }
+      .btn-link { min-height: 52px; }
+    }
 
-      .subtitle {
-        white-space: normal;
-        font-size: 0.82rem;
-      }
-
-      .page {
-        padding: 24px 16px;
-      }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; }
     }
   </style>
 </head>
+
 <body>
-  <div class="page">
-    <header>
+  <header>
+    <div class="container">
       <h1>Patric R. Spence</h1>
-      <p class="subtitle">Professor of Communication · Human–Machine Communication · Crisis &amp; Risk Communication</p>
-      <p class="note">Public academic profiles, publications, and related projects.</p>
-      <hr class="divider">
-    </header>
+      <hr class="accent-rule" aria-hidden="true">
+      <p class="role">Professor of Communication</p>
+      <p class="research-areas">
+        <span>Human–Machine Communication</span>
+        <span class="separator" aria-hidden="true"> · </span>
+        <span>Crisis &amp; Risk Communication</span>
+      </p>
+    </div>
+  </header>
 
-    <main aria-label="Academic profiles and related links">
-      <div class="button-list">
-        <a class="btn-link" href="https://scholar.google.com/citations?user=75AWeKoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">
-          Publications on Google Scholar
-        </a>
-        <a class="btn-link" href="https://orcid.org/0000-0002-1793-6871" target="_blank" rel="noopener noreferrer">
-          ORCID iD
-        </a>
-        <a class="btn-link" href="https://www.webofscience.com/wos/author/record/LEM-0744-2024" target="_blank" rel="noopener noreferrer">
-          Web of Science Researcher Profile
-        </a>
-        <a class="btn-link" href="https://www.sciencedirect.com/author/15847046400/patric-r-spence" target="_blank" rel="noopener noreferrer">
-          ScienceDirect Author Page
-        </a>
-        <a class="btn-link" href="https://topscinet.com/scientist_profile/Spence,%20Patric%20R./2004/?stype=single_year" target="_blank" rel="noopener noreferrer">
-          World’s Top 2% Scientists — TopSciNet
-        </a>
-        <a class="btn-link" href="https://stars.library.ucf.edu/hmc/" target="_blank" rel="noopener noreferrer">
-          Human–Machine Communication Journal
-        </a>
-        <a class="btn-link" href="https://combotlabs.org/" target="_blank" rel="noopener noreferrer">
-          ComBot Labs Website
-        </a>
-        <a class="btn-link" href="https://research.com/u/patric-r-spence" target="_blank" rel="noopener noreferrer">
-          Research.com Profile
-        </a>
-      </div>
-    </main>
+  <main aria-label="Academic profiles and related links">
+    <div class="container">
+      <section class="link-group" aria-labelledby="profiles-heading">
+        <h2 id="profiles-heading">Public academic profiles, publications, and related projects.</h2>
+        <ul class="link-list">
+          <li><a class="btn-link primary" href="https://scholar.google.com/citations?user=75AWeKoAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><span class="label">Publications on Google Scholar</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://orcid.org/0000-0002-1793-6871" target="_blank" rel="noopener noreferrer"><span class="label">ORCID iD</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://www.webofscience.com/wos/author/record/LEM-0744-2024" target="_blank" rel="noopener noreferrer"><span class="label">Web of Science Researcher Profile</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://www.sciencedirect.com/author/15847046400/patric-r-spence" target="_blank" rel="noopener noreferrer"><span class="label">ScienceDirect Author Page</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://topscinet.com/scientist_profile/Spence,%20Patric%20R./2004/?stype=single_year" target="_blank" rel="noopener noreferrer"><span class="label">World’s Top 2% Scientists — TopSciNet</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://research.com/u/patric-r-spence" target="_blank" rel="noopener noreferrer"><span class="label">Research.com Profile</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://combotlabs.org/" target="_blank" rel="noopener noreferrer"><span class="label">ComBot Labs Website</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+          <li><a class="btn-link" href="https://stars.library.ucf.edu/hmc/" target="_blank" rel="noopener noreferrer"><span class="label">Human–Machine Communication Journal</span><span class="arrow" aria-hidden="true">↗</span></a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
 
-    <footer>
-      © <span id="year">2026</span> Patric R. Spence
-    </footer>
-  </div>
+  <footer>
+    <div class="container">© <span id="year">2026</span> Patric R. Spence</div>
+  </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
